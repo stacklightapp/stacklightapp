@@ -37,9 +37,5 @@ Full policy: [stacklightapp.com/privacy/](https://stacklightapp.com/privacy/)
 - Public issue tracker: [stacklightapp/feedback][feedback]
 - Email: [support@stacklightapp.com](mailto:support@stacklightapp.com)
 
-## About
-
-Built by [Fatih Karagöz](https://macdebug.com) in Istanbul.
-
 [app-store]: https://stacklightapp.com
 [feedback]: https://github.com/stacklightapp/feedback/issues

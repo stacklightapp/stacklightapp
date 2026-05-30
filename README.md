@@ -11,6 +11,12 @@ Native iOS and Apple Watch dashboard for your homelab.
 [![Pricing](https://img.shields.io/badge/Pro-%249.99%20one--time-1f2937?style=flat-square)](https://stacklightapp.com)
 [![Feedback](https://img.shields.io/badge/feedback-public%20tracker-orange?style=flat-square)](https://github.com/stacklightapp/feedback/issues)
 
+## Screenshots
+
+| Dashboard | TrueNAS detail | Pi-hole detail | Apple Watch |
+|:---:|:---:|:---:|:---:|
+| ![Dashboard](assets/screenshots/dashboard.png) | ![TrueNAS](assets/screenshots/truenas.png) | ![Pi-hole](assets/screenshots/pihole.png) | ![Apple Watch](assets/screenshots/watch.png) |
+
 ## What it is
 
 A typed HTTP client over your stack. Stacklight is a status panel and remote control for self-hosted services you already run. Talks directly to each service's API. Renders a glanceable dashboard on iOS, iPad, and Apple Watch.

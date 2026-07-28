@@ -43,5 +43,5 @@ Full policy: [stacklightapp.com/privacy/](https://stacklightapp.com/privacy/)
 - Public issue tracker: [stacklightapp/feedback][feedback]
 - Email: [support@stacklightapp.com](mailto:support@stacklightapp.com)
 
-[app-store]: https://stacklightapp.com
+[app-store]: https://apps.apple.com/app/stacklight-homelab-monitor/id6772347262
 [feedback]: https://github.com/stacklightapp/feedback/issues

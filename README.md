@@ -29,6 +29,19 @@ A typed HTTP client over your stack. Stacklight is a status panel and remote con
 
 23 total. New integrations on a regular cadence.
 
+## What's new
+
+**1.0.2** adds Docker containers to the Unraid detail screen (state +
+status for every container) and full notification contents (subject,
+description, time for unread warnings and alerts). Both were user
+requests, shipped two days after they were made.
+
+**1.0.1** fixed the Unraid HTTP 400 some servers hit on refresh:
+queries are now sectioned per data type, so one field an API version
+doesn't know can't take down the whole card.
+
+Full history: [CHANGELOG.md](CHANGELOG.md)
+
 ## Privacy
 
 - No backend. Stacklight has no servers.
